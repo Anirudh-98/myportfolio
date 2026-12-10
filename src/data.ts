@@ -43,7 +43,7 @@ export const profile = {
   photo: '/images/portrait.webp',
   roles: ['full-stack developer', 'startup founder', 'digital product builder'],
   location: 'Hyderabad, India',
-  experience: '6+ years in software development',
+  experience: '3+ years in software development',
   tagline: 'I build digital products that turn ambitious ideas into working experiences.',
   intro:
     'From easy-to-use interfaces to scalable backend systems, I design and develop full-stack web applications that solve real problems and deliver meaningful results.',
@@ -60,9 +60,9 @@ export const profile = {
     /** Path to your intro video in /public, e.g. '/intro.mp4'. Leave empty to show the poster only. */
     video: '',
     videoPoster: '/images/about-video-poster.webp',
-    heading: 'Six years of building for the web, and a studio of my own',
+    heading: 'Three years of building for the web, and a studio of my own',
     paragraphs: [
-      'I’m Anirudh, a full-stack developer and startup founder based in Hyderabad. For more than six years I’ve been designing and building web applications, from the first sketch of an interface to the backend systems that keep it running.',
+      'I’m Anirudh, a full-stack developer and startup founder based in Hyderabad. For more than three years I’ve been designing and building web applications, from the first sketch of an interface to the backend systems that keep it running.',
       'I founded Viscano, a digital studio where I’ve delivered 20+ projects for businesses across India: a lead platform for a brand with 100+ showrooms, a portfolio and booking site for one of the biggest Telugu creators, e-commerce stores, and websites for non-profits and agencies.',
       'Alongside client work, I build my own products. DetailResume, my SaaS, helps job seekers in India get past applicant tracking systems with a free ATS score and an AI rewrite in under a minute.',
       'I care about the details that make a product work: fast load times, search visibility, responsive design and systems that teams can run on their own. If you have an idea worth building, I’d love to hear about it.',
