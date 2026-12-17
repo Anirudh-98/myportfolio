@@ -48,7 +48,7 @@ export const profile = {
   intro:
     'From easy-to-use interfaces to scalable backend systems, I design and develop full-stack web applications that solve real problems and deliver meaningful results.',
   /** The company you founded, shown under the hero text. */
-  previously: { label: 'Viscano', href: 'https://www.viscano.com', projects: '20+' },
+  previously: { label: 'Viscano', href: 'https://www.viscano.com', projects: '25+' },
   email: 'teamviscano@gmail.com',
   /** `display` is what visitors see; `tel` is what the phone dials. */
   phone: { display: '+91 63013 61466', tel: '+916301361466' },
@@ -63,7 +63,7 @@ export const profile = {
     heading: 'Three years of building for the web, and a studio of my own',
     paragraphs: [
       'I’m Anirudh, a full-stack developer and startup founder based in Hyderabad. For more than three years I’ve been designing and building web applications, from the first sketch of an interface to the backend systems that keep it running.',
-      'I founded Viscano, a digital studio where I’ve delivered 20+ projects for businesses across India: a lead platform for a brand with 100+ showrooms, a portfolio and booking site for one of the biggest Telugu creators, e-commerce stores, and websites for non-profits and agencies.',
+      'I founded Viscano, a digital studio where I’ve delivered 25+ projects for businesses across India: a lead platform for a brand with 100+ showrooms, a portfolio and booking site for one of the biggest Telugu creators, e-commerce stores, and websites for non-profits and agencies.',
       'Alongside client work, I build my own products. DetailResume, my SaaS, helps job seekers in India get past applicant tracking systems with a free ATS score and an AI rewrite in under a minute.',
       'I care about the details that make a product work: fast load times, search visibility, responsive design and systems that teams can run on their own. If you have an idea worth building, I’d love to hear about it.',
     ],
@@ -79,6 +79,70 @@ export const profile = {
 }
 
 export const featured: FeaturedProject[] = [
+  {
+    company: 'SS Consultancy',
+    title: 'A study abroad journey that starts at the window seat',
+    summary:
+      'A cinematic website for a study abroad and student visa consultancy, taking students in India from a scroll-driven take-off to a free counselling call.',
+    href: 'https://ssconsultancy.agency/',
+    cover: '/images/ssconsultancy-mockup.webp',
+    screens: ['/images/ssconsultancy-mobile.webp', '/images/ssconsultancy-mobile.webp'],
+    tint: 'to-sky-50',
+    align: 'start',
+    details: {
+      role: 'Full-stack developer, end to end',
+      stack: ['React', 'Next.js', 'Firebase Hosting'],
+      scale: '6 study destinations, 10 Singapore institutions',
+      overview:
+        'SS Consultancy helps students in India plan, apply and get their visa to study in Singapore, the UK, Canada, Australia, Germany and Ireland. I built their website: an immersive, single-page journey that explains the whole process, from the first counselling call to the boarding pass, and leads every visitor to a free consultation.',
+      sections: [
+        {
+          heading: 'The challenge',
+          body: 'Studying abroad is a big decision, and students face too many options, conflicting advice, hidden costs and deadlines that are easy to miss. The site had to make the process feel clear and personal, and give families a reason to trust the team before they pick up the phone.',
+        },
+        {
+          heading: 'What I built',
+          body: 'The site opens inside an aircraft cabin. As you scroll, the camera moves through the window and into the clouds, on the way to Singapore. From there, the page covers the founder, the three core services, six study destinations with their main intakes, ten Singapore institutions and a four-step process from first call to flight.',
+        },
+        {
+          heading: 'Built to convert',
+          body: 'Every section leads to one next step: a free counselling call. A short form asks for the destination, start date and highest qualification, so the counsellor knows the student’s plans before calling back. The phone number stays in the header throughout.',
+        },
+        {
+          heading: 'Built to be found',
+          body: 'Pre-rendered Next.js pages, descriptive metadata and structured data for the organisation, its founder and its services help search engines and AI search tools understand what SS Consultancy offers and where.',
+        },
+      ],
+      highlights: [
+        {
+          title: 'Scroll-driven take-off',
+          body: 'A cabin window hero that flies visitors through the clouds as they scroll, on desktop and mobile.',
+        },
+        {
+          title: 'Destination explorer',
+          body: 'Six countries, filterable by region, each with its main intakes and what it is known for.',
+        },
+        {
+          title: 'Singapore focus',
+          body: 'Ten institutions, from NUS and SMU to collaboration partner LSBF, in one clear list.',
+        },
+        {
+          title: 'Free counselling form',
+          body: 'A quick form that captures a student’s plans, with no fees and no obligation.',
+        },
+        {
+          title: 'Proof up front',
+          body: 'A showcase of student visas and offer letters, alongside the founder’s own story.',
+        },
+        {
+          title: 'SEO and GEO ready',
+          body: 'Structured data, clear metadata and a student FAQ support visibility in Google and AI-powered search.',
+        },
+      ],
+      screenshots: { desktop: '/images/ssconsultancy-desktop.webp', mobile: '/images/ssconsultancy-mobile.webp' },
+      gallery: [],
+    },
+  },
   {
     company: 'DetailResume · my own SaaS product',
     title: 'From resume to interview-ready in 60 seconds',
